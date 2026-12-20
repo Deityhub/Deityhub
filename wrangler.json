@@ -1,0 +1,11 @@
+{
+  "name": "deityhub-stats",
+  "main": "src/index.js",
+  "compatibility_date": "2026-01-01",
+  "vars": {
+    "WORKER_URL": "https://deityhub-stats.judoc96.workers.dev"
+  },
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  }
+}

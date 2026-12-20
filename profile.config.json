@@ -1,0 +1,96 @@
+{
+  "username": "Deityhub",
+  "accent": null,
+  "cache": { "ttlSeconds": 300 },
+  "cards": {
+    "hero": {
+      "enabled": true,
+      "tagline": "complex problems -> simple products",
+      "intro": "I am a Senior Software Engineer who builds software systems teams can grow into and products people actually enjoy using. Over the past 7+ years, I've led zero-to-one builds, executed 100% client platform migrations, and scaled distributed cloud systems across TypeScript, React, Svelte, Node.js, AWS, and Kubernetes. When I'm not shipping production platforms at 360Dialog, I'm tinkering with open-source, offline-capable web tools and writing about software architecture, web performance, and engineering security on my website."
+    },
+    "stats": {
+      "enabled": true,
+      "title": "PLAYER STATS",
+      "width": 560,
+      "columns": 2,
+      "items": ["contributions", "repos", "stars", "forks", "followers", "gists"]
+    },
+    "topLanguages": {
+      "enabled": true,
+      "title": "Top languages/framework",
+      "width": 440,
+      "count": 20,
+      "hide": []
+    },
+    "streak": {
+      "enabled": true,
+      "title": "STREAK COMBO",
+      "width": 440
+    },
+    "contributions": {
+      "enabled": true,
+      "title": "CONTRIBUTIONS",
+      "weeks": 53,
+      "scale": "accent",
+      "accent": null
+    },
+    "skills": {
+      "enabled": true,
+      "perRow": 4,
+      "items": [
+        { "name": "typescript", "message": "expert", "color": "#3178c6" },
+        { "name": "javascript", "message": "expert", "color": "#f7df1e" },
+        { "name": "react", "message": "expert", "color": "#61dafb" },
+        { "name": "next.js", "message": "shipping", "color": "#181717" },
+        { "name": "svelte", "message": "builder", "color": "#ff3e00" },
+        { "name": "node.js", "message": "senior", "color": "#339933" },
+        { "name": "tailwind", "message": "css", "color": "#06b7d4" },
+        { "name": "redux", "message": "state", "color": "#764abc" },
+        { "name": "tanstack", "message": "query", "color": "#ff4154" },
+        { "name": "postgresql", "message": "sql", "color": "#4169e1" },
+        { "name": "mongodb", "message": "nosql", "color": "#47a248" },
+        { "name": "redis", "message": "cache", "color": "#d82c20" },
+        { "name": "kafka", "message": "events", "color": "#231f20" },
+        { "name": "aws", "message": "cloud", "color": "#ff9900" },
+        { "name": "docker", "message": "containers", "color": "#2496ed" },
+        { "name": "kubernetes", "message": "helm", "color": "#326ce5" },
+        { "name": "cloudflare", "message": "edge", "color": "#f38020" },
+        { "name": "vercel", "message": "deploy", "color": "#000000" },
+        { "name": "github actions", "message": "ci-cd", "color": "#2088ff" },
+        { "name": "vitest", "message": "unit · e2e", "color": "#2ea44f" },
+        { "name": "open source", "message": "MIT", "color": "#16a34a" },
+        { "name": "mentoring", "message": "growth", "color": "#ff4d8d" }
+      ]
+    },
+    "achievements": {
+      "enabled": true,
+      "title": "ACHIEVEMENTS",
+      "perRow": 5
+    },
+    "stack": {
+      "enabled": true,
+      "perRow": 8,
+      "icons": [
+        "typescript", "javascript", "react", "nextdotjs",
+        "svelte", "nodedotjs", "tailwindcss", "postgresql",
+        "redis", "amazonwebservices", "docker", "kubernetes",
+        "vercel", "github", "githubactions", "git"
+      ],
+      "colors": {}
+    },
+    "projects": {
+      "enabled": true,
+      "title": "SELECTED WORK",
+      "width": 640,
+      "maxDesc": 92,
+      "items": ["mdstudio", "ream", "lienzo", "qr-code-gen", "job-application-tracker", "unsee"]
+    },
+    "links": [
+      { "item": "portfolio", "label": "portfolio", "url": "https://judeojini.com", "color": "#8b5cf6", "icon": "globe" },
+      { "item": "linkedin", "label": "linkedin", "url": "https://www.linkedin.com/in/chizoba-jude-ojini", "color": "#0a66c2", "icon": "linkedin" },
+      { "item": "npm", "label": "npm", "url": "https://www.npmjs.com/~deityhub", "color": "#cb3837", "icon": "npm" },
+      { "item": "email", "label": "email", "url": "mailto:contact@judeojini.com", "color": "#ff6b35", "icon": "mail" },
+      { "item": "resume", "label": "resume", "url": "https://drive.google.com/file/d/19DDVBIr_yhV4gLxK32tblpcSomr-Z_kj/view?usp=sharing", "color": "#22c55e", "icon": "file" }
+    ]
+  }
+}
