@@ -160,18 +160,11 @@ function buildStackIcons() {
   return out;
 }
 
-function truncate(s, n) {
-  if (!s || s.length <= n) return s ?? "";
-  const cut = s.slice(0, n);
-  const last = cut.lastIndexOf(" ");
-  return (last > n * 0.6 ? cut.slice(0, last) : cut) + "…";
-}
-
-function buildProjectRows(items, repos, maxDesc) {
+function buildProjectRows(items, repos) {
   const rows = [];
   for (const name of items) {
     const repo = repos.find((r) => r.name === name);
-    rows.push({ name, stars: repo?.stargazers_count ?? 0, desc: truncate(repo?.description ?? "", maxDesc) });
+    rows.push({ name, stars: repo?.stargazers_count ?? 0, desc: repo?.description ?? "" });
   }
   return rows;
 }
@@ -291,9 +284,10 @@ export default {
           const cfg = cards.projects ?? {};
           if (cfg.enabled === false) return json({ error: "projects card disabled" }, 404);
           const core = await getCore(env);
-          const rows = buildProjectRows(cfg.items ?? [], core.repos, cfg.maxDesc ?? 92);
+          const rows = buildProjectRows(cfg.items ?? [], core.repos);
           if (!rows.length) return json({ error: "no projects configured" }, 404);
-          return svg(renderProjects(rows, t, cfg));
+          const width = cfg.width ?? contributionsWidth(cards.contributions ?? {});
+          return svg(renderProjects(rows, t, { ...cfg, width }));
         }
         if (name === "achievements") {
           const cfg = cards.achievements ?? {};

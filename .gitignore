@@ -3,3 +3,4 @@ node_modules/
 .dev.vars
 preview.html
 .DS_Store
+.env

@@ -3,13 +3,6 @@
   <img alt="Chizoba Jude Ojini — Senior Software Engineer" src="https://deityhub-stats.judoc96.workers.dev/hero.svg">
 </picture>
 
-![Skills](https://deityhub-stats.judoc96.workers.dev/skills.svg)
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/stack.svg?theme=dark">
-  <img alt="Tech stack" src="https://deityhub-stats.judoc96.workers.dev/stack.svg">
-</picture>
-
 <table>
   <tr>
     <td valign="top" width="50%">
@@ -30,6 +23,16 @@
         <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/streak.svg?theme=dark">
         <img alt="Streak stats" src="https://deityhub-stats.judoc96.workers.dev/streak.svg">
       </picture>
+      <br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/stack.svg?theme=dark">
+        <img alt="Tech stack" src="https://deityhub-stats.judoc96.workers.dev/stack.svg">
+      </picture>
+      <br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/skills.svg?theme=dark">
+        <img alt="Skills" src="https://deityhub-stats.judoc96.workers.dev/skills.svg">
+      </picture>
     </td>
   </tr>
 </table>
@@ -38,17 +41,17 @@
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/projects.svg?theme=dark">
   <img alt="Selected work" src="https://deityhub-stats.judoc96.workers.dev/projects.svg">
 </picture>
-
+<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/contributions.svg?theme=dark">
   <img alt="Contribution graph" src="https://deityhub-stats.judoc96.workers.dev/contributions.svg">
 </picture>
-
+<br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/achievements.svg?theme=dark">
   <img alt="GitHub achievements" src="https://deityhub-stats.judoc96.workers.dev/achievements.svg">
 </picture>
-
+<br>
 <p>
   <a href="https://judeojini.com"><img alt="Portfolio" src="https://deityhub-stats.judoc96.workers.dev/badge/portfolio.svg"></a>
   <a href="https://www.linkedin.com/in/chizoba-jude-ojini"><img alt="LinkedIn" src="https://deityhub-stats.judoc96.workers.dev/badge/linkedin.svg"></a>

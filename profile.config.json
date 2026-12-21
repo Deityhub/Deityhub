@@ -6,7 +6,7 @@
     "hero": {
       "enabled": true,
       "tagline": "complex problems -> simple products",
-      "intro": "I am a Senior Software Engineer who builds software systems teams can grow into and products people actually enjoy using. Over the past 7+ years, I've led zero-to-one builds, executed 100% client platform migrations, and scaled distributed cloud systems across TypeScript, React, Svelte, Node.js, AWS, and Kubernetes. When I'm not shipping production platforms at 360Dialog, I'm tinkering with open-source, offline-capable web tools and writing about software architecture, web performance, and engineering security on my website."
+      "intro": "I am a Senior Software Engineer who builds software systems teams can grow into and products people actually enjoy using. Over the past 7+ years, I've led zero-to-one builds, executed 100% client platform migrations, and scaled distributed cloud systems across TypeScript, React, Svelte, Node.js, AWS, and Kubernetes. When I'm not shipping production platforms, I'm tinkering with open-source, offline-capable web tools and writing about software architecture, web performance, and engineering security on my website."
     },
     "stats": {
       "enabled": true,
@@ -81,8 +81,6 @@
     "projects": {
       "enabled": true,
       "title": "SELECTED WORK",
-      "width": 640,
-      "maxDesc": 92,
       "items": ["mdstudio", "ream", "lienzo", "qr-code-gen", "job-application-tracker", "unsee"]
     },
     "links": [

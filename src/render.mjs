@@ -402,27 +402,81 @@ export const HAND_ICONS = {
   file: '<path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/><path d="M16 13H8"/><path d="M16 17H8"/>'
 };
 
+function charWidthFactor(ch) {
+  if (ch === " ") return 0.3;
+  if (ch === "…") return 1.0;
+  if ("iljtfrI.,:;'|!()[]{}".includes(ch)) return 0.34;
+  if ("mwMW@".includes(ch)) return 0.86;
+  if (ch >= "A" && ch <= "Z") return 0.65;
+  if (ch >= "0" && ch <= "9") return 0.57;
+  return 0.54;
+}
+
+function measureText(str, fontSize) {
+  let width = 0;
+  for (const ch of str) width += charWidthFactor(ch);
+  return width * fontSize;
+}
+
+function wrapTextToWidth(str, maxWidth, fontSize) {
+  const words = String(str).split(/\s+/).filter(Boolean);
+  const lines = [];
+  let line = "";
+  for (const word of words) {
+    const next = line ? `${line} ${word}` : word;
+    if (measureText(next, fontSize) <= maxWidth) {
+      line = next;
+    } else {
+      if (line) lines.push(line);
+      if (measureText(word, fontSize) > maxWidth) {
+        let chunk = "";
+        for (const ch of word) {
+          if (chunk && measureText(chunk + ch, fontSize) > maxWidth) {
+            lines.push(chunk);
+            chunk = ch;
+          } else {
+            chunk += ch;
+          }
+        }
+        line = chunk;
+      } else {
+        line = word;
+      }
+    }
+  }
+  if (line) lines.push(line);
+  return lines;
+}
+
 export function renderProjects(rows, theme, cfg) {
   const w = cfg.width ?? 640;
   const pad = 20;
-  const rowH = 52;
-  const h = 52 + rows.length * rowH + 8;
+  const descFontSize = 11.5;
+  const descLineH = 15;
+  const baseRowH = 52;
+  const descMaxWidth = w - pad * 2;
+  const descLines = rows.map((row) => (row.desc ? wrapTextToWidth(row.desc, descMaxWidth, descFontSize) : []));
+  const rowHeights = descLines.map((lines) => (lines.length ? baseRowH + (lines.length - 1) * descLineH : 34));
+  const h = 52 + rowHeights.reduce((a, b) => a + b, 0) + 8;
   let s = svgOpen(w + 6, h + 6);
   s = frame(s, w, h, theme, theme.accents[4]);
   s = cardTitle(s, cfg.title ?? "SELECTED WORK", theme);
+  let y = 52;
   rows.forEach((row, i) => {
-    const y = 52 + i * rowH;
+    const lines = descLines[i];
     s += `<text x="${pad}" y="${y + 19}" font-size="13.5" font-weight="700" fill="${theme.ink}">${esc(row.name)}</text>`;
     const count = String(row.stars);
     const cw = count.length * 7.6;
     s += `<g transform="translate(${w - pad - cw - 22},${y + 6}) scale(0.55)" fill="#ffb020" stroke="${theme.ink}" stroke-width="2.5" stroke-linejoin="round"><path d="${STARS_D}"/></g>`;
     s += `<text x="${w - pad}" y="${y + 19}" text-anchor="end" font-size="12.5" font-weight="700" fill="${theme.ink}" font-family='${MONO}'>${esc(count)}</text>`;
-    if (row.desc) {
-      s += `<text x="${pad}" y="${y + 40}" font-size="11.5" fill="${theme.muted}">${esc(row.desc)}</text>`;
-    }
+    lines.forEach((ln, li) => {
+      s += `<text x="${pad}" y="${y + 40 + li * descLineH}" font-size="${descFontSize}" fill="${theme.muted}">${esc(ln)}</text>`;
+    });
     if (i < rows.length - 1) {
-      s += `<line x1="${pad}" y1="${y + 46}" x2="${w - pad}" y2="${y + 46}" stroke="${theme.rule}" stroke-width="1.5"/>`;
+      const divY = lines.length ? y + 40 + (lines.length - 1) * descLineH + 6 : y + 28;
+      s += `<line x1="${pad}" y1="${divY}" x2="${w - pad}" y2="${divY}" stroke="${theme.rule}" stroke-width="1.5"/>`;
     }
+    y += rowHeights[i];
   });
   return s + "</svg>";
 }
@@ -440,13 +494,13 @@ export function renderBadge(link, icon) {
   s += `<rect x="1" y="1" width="${w - 2}" height="${h - 2}" rx="9" fill="${link.color}" stroke="#111827" stroke-width="2"/>`;
   const fg = onColor(link.color);
   const ix = 13;
-  const iy = (h - iconSize) / 2 + 1;
+  const iy = (h - iconSize) / 2;
   if (icon.type === "fill") {
     s += `<g transform="translate(${ix},${iy}) scale(${iconSize / 24})"><path d="${icon.d}" fill="${fg}"/></g>`;
   } else {
     s += `<g transform="translate(${ix},${iy}) scale(${iconSize / 24})" fill="none" stroke="${fg}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${icon.d}</g>`;
   }
-  s += `<text x="${ix + iconSize + gap}" y="${h / 2 + 8.5}" font-size="12.5" font-weight="700" fill="${fg}">${esc(label)}</text>`;
+  s += `<text x="${ix + iconSize + gap}" y="${h / 2 + 4}" font-size="12.5" font-weight="700" fill="${fg}">${esc(label)}</text>`;
   return s + "</svg>";
 }
 
