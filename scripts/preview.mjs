@@ -3,7 +3,7 @@ import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
-const API = process.env.PREVIEW_API ?? "http://localhost:8787";
+const API = process.env.PREVIEW_API ?? "http://localhost:3000";
 
 const LINKS = [
   ["Portfolio", "https://judeojini.com", "portfolio"],
@@ -22,10 +22,15 @@ function readme(theme) {
     ${img("hero")}
     <img src="${API}/skills.svg" alt="skills">
     ${img("stack")}
-    ${img("stats")}
-    <div class="row">${img("top-langs")}${img("streak")}</div>
-    ${img("contributions")}
+    <div class="two-col">
+      <div class="col">${img("top-langs")}</div>
+      <div class="col stack-col">
+        ${img("stats")}
+        ${img("streak")}
+      </div>
+    </div>
     ${img("projects")}
+    ${img("contributions")}
     ${img("achievements")}
     <div class="links">${badges}</div>
   `;
@@ -46,7 +51,11 @@ const page = `<!doctype html>
   .gh a { color: #0969da; text-decoration: none; }
   .gh.dark a { color: #4493f8; }
   .gh img { max-width: 100%; display: block; margin: 10px 0; }
-  .row { display: flex; gap: 12px; flex-wrap: wrap; align-items: flex-start; }
+  .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; align-items: start; max-width: 740px; margin: 10px 0; }
+  .two-col .col { min-width: 0; }
+  .two-col .stack-col { display: flex; flex-direction: column; gap: 16px; }
+  .two-col img { width: 100%; height: auto; margin: 0; }
+  @media (max-width: 600px) { .two-col { grid-template-columns: 1fr; } }
   .links { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 4px; }
   .badge { display: inline-block; margin: 0; }
 </style>

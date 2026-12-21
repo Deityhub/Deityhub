@@ -240,6 +240,16 @@ export function renderStreak(streak, theme, cfg) {
   return s + "</svg>";
 }
 
+export function contributionsWidth(cfg = {}) {
+  const weeks = cfg.weeks ?? 53;
+  const cell = 10;
+  const gap = 3;
+  const pitch = cell + gap;
+  const left = 32;
+  const gridW = weeks * pitch - gap;
+  return left + gridW + 16;
+}
+
 export function renderContributions(days, themeName, theme, cfg) {
   const weeks = cfg.weeks ?? 53;
   const cell = 10;
@@ -247,8 +257,7 @@ export function renderContributions(days, themeName, theme, cfg) {
   const pitch = cell + gap;
   const left = 32;
   const gridTop = 50;
-  const gridW = weeks * pitch - gap;
-  const w = left + gridW + 16;
+  const w = contributionsWidth(cfg);
   const h = gridTop + 7 * pitch - gap + 30;
   const counts = new Map(days.map((d) => [d.date, d.contributionCount]));
   let scale;
@@ -444,7 +453,7 @@ export function renderBadge(link, icon) {
 export function renderAchievements(items, theme, cfg) {
   const title = cfg.title ?? "ACHIEVEMENTS";
   if (!items.length) {
-    const w = 440;
+    const w = cfg.width ?? 440;
     const h = 96;
     let s = svgOpen(w + 6, h + 6);
     s = frame(s, w, h, theme, theme.accents[1]);
@@ -455,10 +464,11 @@ export function renderAchievements(items, theme, cfg) {
   const perRow = cfg.perRow ?? 5;
   const pad = 20;
   const gap = 10;
-  const tileW = 112;
+  const naturalW = pad * 2 + perRow * 112 + (perRow - 1) * gap;
+  const w = cfg.width ?? naturalW;
+  const tileW = (w - pad * 2 - gap * (perRow - 1)) / perRow;
   const tileH = 118;
   const rows = Math.ceil(items.length / perRow);
-  const w = pad * 2 + perRow * tileW + (perRow - 1) * gap;
   const h = 52 + rows * (tileH + gap) - gap + 8;
   let s = svgOpen(w + 6, h + 6);
   s = frame(s, w, h, theme, theme.accents[1]);

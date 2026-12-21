@@ -3,7 +3,9 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "wrangler dev",
+    "dev": "node server.js",
+    "build": "node --check server.js && node --check src/index.js && node --check src/data.mjs && node --check src/render.mjs && node --check src/brand-colors.mjs && node --check src/icons.js",
+    "start": "node server.js",
     "deploy": "wrangler deploy",
     "secret": "wrangler secret put GITHUB_TOKEN",
     "build:icons": "node scripts/build-icons.mjs",

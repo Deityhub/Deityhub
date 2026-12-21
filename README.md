@@ -10,30 +10,38 @@
   <img alt="Tech stack" src="https://deityhub-stats.judoc96.workers.dev/stack.svg">
 </picture>
 
-<picture>
-  <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?theme=dark&cols=1">
-  <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?theme=dark">
-  <source media="(max-width: 600px)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?cols=1">
-  <img alt="GitHub stats" src="https://deityhub-stats.judoc96.workers.dev/stats.svg">
-</picture>
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/top-langs.svg?theme=dark">
+        <img alt="Top languages" src="https://deityhub-stats.judoc96.workers.dev/top-langs.svg">
+      </picture>
+    </td>
+    <td valign="top" width="50%">
+      <picture>
+        <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?theme=dark&cols=1">
+        <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?theme=dark">
+        <source media="(max-width: 600px)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?cols=1">
+        <img alt="GitHub stats" src="https://deityhub-stats.judoc96.workers.dev/stats.svg">
+      </picture>
+      <br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/streak.svg?theme=dark">
+        <img alt="Streak stats" src="https://deityhub-stats.judoc96.workers.dev/streak.svg">
+      </picture>
+    </td>
+  </tr>
+</table>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/top-langs.svg?theme=dark">
-  <img alt="Top languages" src="https://deityhub-stats.judoc96.workers.dev/top-langs.svg">
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/streak.svg?theme=dark">
-  <img alt="Streak stats" src="https://deityhub-stats.judoc96.workers.dev/streak.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/projects.svg?theme=dark">
+  <img alt="Selected work" src="https://deityhub-stats.judoc96.workers.dev/projects.svg">
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/contributions.svg?theme=dark">
   <img alt="Contribution graph" src="https://deityhub-stats.judoc96.workers.dev/contributions.svg">
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/projects.svg?theme=dark">
-  <img alt="Selected work" src="https://deityhub-stats.judoc96.workers.dev/projects.svg">
 </picture>
 
 <picture>

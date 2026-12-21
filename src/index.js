@@ -1,4 +1,4 @@
-import config from "../profile.config.json";
+import config from "../profile.config.json" with { type: "json" };
 import { fetchCore, fetchLangTotals, fetchContribRange, fetchAchievementList, inlineImage, computeStreak } from "./data.mjs";
 import { BRAND_COLORS } from "./brand-colors.mjs";
 import { ICONS } from "./icons.js";
@@ -15,6 +15,7 @@ import {
   renderProjects,
   renderBadge,
   renderAchievements,
+  contributionsWidth,
   HAND_ICONS
 } from "./render.mjs";
 
@@ -298,7 +299,8 @@ export default {
           const cfg = cards.achievements ?? {};
           if (cfg.enabled === false) return json({ error: "achievements card disabled" }, 404);
           const achievements = await getAchievements(env);
-          return svg(renderAchievements(achievements, t, cfg));
+          const achCfg = { ...cfg, width: cfg.width ?? contributionsWidth(cards.contributions ?? {}) };
+          return svg(renderAchievements(achievements, t, achCfg));
         }
         if (name === "stats") {
           const cfg = url.searchParams.get("cols") === "1" ? { ...(cards.stats ?? {}), columns: 1 } : (cards.stats ?? {});
