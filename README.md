@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/hero.svg?theme=dark">
-  <img alt="Chizoba Jude Ojini — Senior Software Engineer" src="https://deityhub-stats.judoc96.workers.dev/hero.svg">
+  <img alt="Chizoba Jude Ojini — Senior Software Engineer" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/hero.svg">
 </picture>
 
 <table>
@@ -8,7 +8,7 @@
     <td valign="top" width="50%">
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/top-langs.svg?theme=dark">
-        <img alt="Top languages" src="https://deityhub-stats.judoc96.workers.dev/top-langs.svg">
+        <img alt="Top languages" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/top-langs.svg">
       </picture>
     </td>
     <td valign="top" width="50%">
@@ -16,22 +16,22 @@
         <source media="(prefers-color-scheme: dark) and (max-width: 600px)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?theme=dark&cols=1">
         <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?theme=dark">
         <source media="(max-width: 600px)" srcset="https://deityhub-stats.judoc96.workers.dev/stats.svg?cols=1">
-        <img alt="GitHub stats" src="https://deityhub-stats.judoc96.workers.dev/stats.svg">
+        <img alt="GitHub stats" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/stats.svg">
       </picture>
       <br>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/streak.svg?theme=dark">
-        <img alt="Streak stats" src="https://deityhub-stats.judoc96.workers.dev/streak.svg">
+        <img alt="Streak stats" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/streak.svg">
       </picture>
       <br>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/stack.svg?theme=dark">
-        <img alt="Tech stack" src="https://deityhub-stats.judoc96.workers.dev/stack.svg">
+        <img alt="Tech stack" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/stack.svg">
       </picture>
       <br>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/skills.svg?theme=dark">
-        <img alt="Skills" src="https://deityhub-stats.judoc96.workers.dev/skills.svg">
+        <img alt="Skills" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/skills.svg">
       </picture>
     </td>
   </tr>
@@ -39,17 +39,17 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/projects.svg?theme=dark">
-  <img alt="Selected work" src="https://deityhub-stats.judoc96.workers.dev/projects.svg">
+  <img alt="Selected work" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/projects.svg">
 </picture>
 <br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/contributions.svg?theme=dark">
-  <img alt="Contribution graph" src="https://deityhub-stats.judoc96.workers.dev/contributions.svg">
+  <img alt="Contribution graph" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/contributions.svg">
 </picture>
 <br>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://deityhub-stats.judoc96.workers.dev/achievements.svg?theme=dark">
-  <img alt="GitHub achievements" src="https://deityhub-stats.judoc96.workers.dev/achievements.svg">
+  <img alt="GitHub achievements" style="width:100%;height:auto" src="https://deityhub-stats.judoc96.workers.dev/achievements.svg">
 </picture>
 <br>
 <p>
