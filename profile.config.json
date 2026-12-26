@@ -81,7 +81,7 @@
     "projects": {
       "enabled": true,
       "title": "SELECTED WORK",
-      "items": ["mdstudio", "ream", "lienzo", "qr-code-gen", "job-application-tracker", "unsee"]
+      "items": ["mdstudio", "ream", "lienzo", "qr-code-gen", "job-application-tracker", "unsee", "tinta"]
     },
     "links": [
       { "item": "portfolio", "label": "portfolio", "url": "https://judeojini.com", "color": "#8b5cf6", "icon": "globe" },
